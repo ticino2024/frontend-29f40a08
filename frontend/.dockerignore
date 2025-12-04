@@ -1,0 +1,9 @@
+node_modules
+build
+dist
+coverage
+.git
+.idea
+.vscode
+.DS_Store
+npm-debug.log*
